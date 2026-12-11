@@ -79,381 +79,807 @@ const googleReviewURL = "https://g.page/r/CWQ6oS4buVX2EAE/review";
 const reviews = [
 
 {
-"title": "眼睛更放松",
-"text": "平时工作长时间看电脑，加上常常开会，眼睛很容易疲劳。👁️ 这里不是随便帮你配一副眼镜，而是真的会深入了解你的用眼习惯，再精准调整适合的镜片。戴了之后，整个人轻松很多！👍"
+title:"验光 / 眼睛检查｜晚上开车终于清楚了",
+text:"之前一直觉得自己度数没变，懒得重新检查。这次来 NCA 验光，验光师一项一项做得很仔细，还跟我解释为什么晚上开车会觉得灯光散开。新眼镜戴了一个星期，晚上开车真的清楚很多，后悔没早点来。"
 },
 
 {
-"title": "Eyes Feel More Relaxed",
-"text": "I spend long hours on the computer and in meetings every day, so my eyes get tired easily. 👓 Here, they don’t just sell you glasses — they genuinely take time to understand your lifestyle before recommending the right lenses. After wearing them, my eyes feel much more relaxed! 😌"
+title:"Eye Test｜Night Driving Is So Much Clearer",
+text:"I always assumed my prescription hadn't changed, so I kept putting off a new test. The optometrist here went through every step carefully and explained why lights looked smeared when I drove at night. A week in with the new glasses and night driving is so much clearer. Wish I had come sooner."
 },
 
 {
-"title": "高品质",
-"text": "店里环境、服务和专业度都跟一般眼镜店完全不一样。✨ 最贴心的是完全不会一直 push 你买贵的，而是真的根据你的实际需求来给建议，整个过程非常舒服！💯"
+title:"验光 / 眼睛检查｜终于找到头晕的原因",
+text:"之前在别家配的眼镜戴了两个月一直头晕，还以为是自己适应不了。来这里重新检查才发现散光角度有偏差。重新做了一副，戴上去马上感觉不一样，头晕也没有了，真的很感谢。"
 },
 
 {
-"title": "High Quality Experience",
-"text": "The environment, service, and professionalism here are on a whole different level compared to typical optical shops. 💎 Most importantly, they never push expensive products unnecessarily. Their recommendations are genuinely tailored to your actual needs! 🌟"
+title:"Eye Test｜They Found the Cause of My Dizziness",
+text:"My glasses from another shop gave me dizzy spells for two months and I thought it was just me not adjusting. A re-test here found the astigmatism axis was off. With the new pair I felt the difference immediately and the dizziness is gone. Really grateful."
 },
 
 {
-"title": "长期照顾",
-"text": "最让我认可的是他们不是卖完就结束，后续还会主动 follow up 我的佩戴情况。🤝 现在很少能遇到这种会真正长期照顾顾客的良心店了，非常暖心。❤️"
+title:"验光 / 眼睛检查｜验光过程真的很有耐心",
+text:"我是那种验光时一直说「好像差不多」的人，自己都觉得不好意思。验光师完全没有不耐烦，一次次帮我对比，直到我真的确定哪个比较清楚。这种耐心真的很难得。"
 },
 
 {
-"title": "Long-Term Care",
-"text": "What I appreciate most is that they don’t just disappear after the sale. 🥰 They actually follow up to check how the glasses are working for me. It is truly rare to find this kind of genuine, long-term care nowadays. 👏"
+title:"Eye Test｜So Patient During the Eye Examination",
+text:"I'm the kind of person who keeps saying \"they look about the same\" during an eye test, and I felt a bit embarrassed. The optometrist was never impatient and kept comparing until I was really sure which was clearer. That kind of patience is rare."
 },
 
 {
-"title": "跨境客户",
-"text": "原本以为跨境配眼镜流程会比较麻烦，结果顺畅得超出想象！✈️ 验光非常细致，验光师也很愿意花时间耐心解释，完全没有催促感。难怪这么多新加坡朋友会特别安排过来！"
+title:"验光 / 眼睛检查｜不只是卖眼镜，也关心眼睛健康",
+text:"本来只是想换个镜框顺便验光，结果验光师发现我眼睛很干，还教我平时用电脑时怎么让眼睛休息。感觉他们是真的关心眼睛健康，不只是卖眼镜。"
 },
 
 {
-"title": "Cross-Border Experience",
-"text": "I thought getting glasses across the border would be troublesome, but the whole process was surprisingly smooth! 🚆 The eye test was incredibly detailed, and everything was explained patiently without any rush. No wonder so many friends come here specially! 🙌"
+title:"Eye Test｜They Genuinely Care About Eye Health",
+text:"I only came to change my frame and do a quick test, but the optometrist noticed my eyes were quite dry and showed me how to rest them during computer work. It felt like they genuinely care about eye health, not just selling glasses."
 },
 
 {
-"title": "不喜欢 Hard Sell",
-"text": "现在很多店一进去就疯狂推销各种 upgrade，🚫 这里反而会先聆听你的需求，再慢慢给建议，整体毫无压迫感，体验感拉满，真的非常让人放心！🥰"
+title:"验光 / 眼睛检查｜没有预约也能轻松安排",
+text:"下班顺路走进来，没有预约，以为要等很久，结果很快就安排我验光了。整个过程没有一直推销，有什么选择都讲清楚让我自己决定，感觉很舒服。"
 },
 
 {
-"title": "No Hard Selling",
-"text": "Nowadays, many shops push upgrades the moment you walk in, but here they listen to your needs first before giving honest recommendations. 🙅‍♂️ A very low-pressure and highly pleasant experience! ⭐"
+title:"Eye Test｜A Smooth Walk-In Experience",
+text:"Walked in after work with no appointment and expected a long wait, but they got me in quickly. No constant upselling, they just explained the options and let me decide. A very comfortable experience."
 },
 
 {
-"title": "多焦点真实体验",
-"text": "以前开始老花后，最烦的就是出门要带几副眼镜换来换去。👓 现在终于可以一副轻松搞定！看菜单、刷手机、开车都无比方便，生活品质瞬间提升了很多！🚗"
+title:"验光 / 眼睛检查｜根据需要推荐，不乱推销",
+text:"这次度数只加深了一点，我本来以为一定要换整副贵的。验光师很老实地跟我说，按我的用眼习惯普通镜片就够了。这样诚实的店现在真的不多，以后会一直回来。"
 },
 
 {
-"title": "Real Progressive Lens Experience",
-"text": "After presbyopia kicked in, constantly searching for and switching glasses became very frustrating. 🎯 Now, one pair solves everything — reading menus, checking my phone, and driving. My quality of life has improved significantly! 📱"
+title:"Eye Test｜Honest Advice Without Upselling",
+text:"My power only went up slightly and I assumed I'd have to buy an expensive new pair. The optometrist honestly told me standard lenses were enough for how I use my eyes. Shops this honest are hard to find. I'll keep coming back."
 },
 
 {
-"title": "小孩配眼镜",
-"text": "带孩子来配镜，做家长的最重要是安心。👧 这里不仅检查仔细，还会耐心解释为什么近视会越来越深，并教孩子平时怎么正确保护眼睛，是真的用心，而不只是卖镜片。🎒"
+title:"验光 / 眼睛检查｜第一次这么了解自己的眼睛",
+text:"检查做得比我想象中全面，不只是看度数，还检查了眼睛其他的状况。最后把结果一项一项解释给我听，我第一次这么清楚自己眼睛的情况。"
 },
 
 {
-"title": "Kids Eye Care",
-"text": "As a parent, reassurance matters most. 🧒 They didn't just sell us lenses; they took the time to explain why myopia progresses and taught my child how to protect their eyes in daily life. Highly recommended! ❤️"
+title:"Eye Test｜A Thorough Check-Up and Clear Explanation",
+text:"The check-up was more thorough than I expected, not just the prescription but other aspects of my eyes too. They went through the results one by one, and for the first time I really understand the condition of my eyes."
 },
 
 {
-"title": "夜驾高级体验",
-"text": "以前晚上开车最怕对面照过来的车灯，眼睛晃得很辛苦。🌙 现在戴了这副好多了，原来好的镜片真的会大大提升驾驶的安全性与舒适度！🚗"
+title:"验光 / 眼睛检查｜对长辈特别有耐心",
+text:"带七十多岁的妈妈来配眼镜，她听力不太好，反应也比较慢。店员一直很温柔地放慢说话，耐心等她回答，一点都没有催。看到妈妈戴上新眼镜开心的样子，我们全家都很感激。"
 },
 
 {
-"title": "Better Night Driving",
-"text": "Driving at night used to be very uncomfortable because of the blinding headlight glare. 🌃 Now, it feels much better! I didn’t realise high-quality lenses could make such a huge difference to the driving experience. 🏎️"
+title:"Eye Test｜So Gentle and Patient With My Elderly Mum",
+text:"Brought my mum, who is in her seventies, for new glasses. Her hearing isn't great and she's slow to respond, but the staff spoke gently and slowly and waited patiently without rushing her. Seeing how happy she was with her new glasses meant a lot to our whole family."
 },
 
 {
-"title": "审美 + 专业",
-"text": "在这里选镜框完全不会盲目跟风流行，顾问会根据你的脸型、职业和个人气质来帮忙挑选。✨ 戴出来整个人真的显得特别有精神、专业度加分！💼"
+title:"儿童视力｜孩子第一次验光也不害怕了",
+text:"孩子第一次验光很紧张，一直拉着我的手。验光师很会跟小朋友聊天，用玩游戏的方式做检查，她后来还说下次还要来。做家长的看到真的很安心。"
 },
 
 {
-"title": "Style + Professional Advice",
-"text": "They don’t just follow trends blindly when helping you choose frames. 🕶️ They carefully consider your face shape, profession, and overall style. The final look genuinely makes me look sharper and more refreshed! 🌟"
+title:"Kids' Eye Test｜A Fun First Eye Examination",
+text:"My kid was really nervous at her first eye test and wouldn't let go of my hand. The optometrist chatted with her and turned the test into a little game. Afterwards she said she wants to come again. As a parent, that put me at ease."
 },
 
 {
-"title": "解决问题",
-"text": "来了之后我才猛然发现，很多时候不是眼镜本身不好，而是之前的度数根本没有验对。🔍 这里的验光师非常仔细，能帮你精准找出真正的视觉问题。💡"
+title:"儿童视力｜耐心解释孩子的视力情况",
+text:"学校视力检查说孩子可能近视，我们当时很慌。来这里检查后，验光师详细解释了孩子的情况和平时要注意什么，没有吓我们，也没有乱推销，心里踏实多了。"
 },
 
 {
-"title": "Finding The Real Problem",
-"text": "After coming here, I realised the issue wasn’t the glasses themselves — my previous prescriptions simply weren’t accurate. 🎯 They really spent the time to pinpoint and solve the actual problem. 🧐"
+title:"Kids' Eye Test｜Clear and Reassuring Advice for Parents",
+text:"The school screening said our son might be short-sighted and we were worried. The optometrist explained his condition clearly and what we should watch out for at home, without scaring us or pushing anything. We left feeling much calmer."
 },
 
 {
-"title": "信任感",
-"text": "现在我很乐意把身边的家人和朋友都介绍过来，因为知道这里做事诚实可靠、不会乱开价。🤝 这种能让人把眼睛放心的安心感，真的比便宜更重要。💯"
+title:"儿童视力｜终于选到孩子喜欢的眼镜",
+text:"孩子挑镜框挑了快半小时，一下要蓝色一下要黑色。店员一直陪着他试，还帮他看哪副戴起来最舒服。最后选到他自己很喜欢的，现在每天都愿意乖乖戴。"
 },
 
 {
-"title": "Trust & Confidence",
-"text": "I now confidently recommend this place to my family and friends because I know they operate with high integrity. 🔒 That absolute peace of mind matters so much more than a cheap price tag! ⭐"
+title:"Kids' Glasses｜Found a Frame My Child Loves",
+text:"My kid spent almost half an hour choosing a frame, changing his mind between blue and black. The staff stayed with him the whole time and helped check which felt most comfortable. He loves the pair he picked and actually wants to wear them every day."
 },
 
 {
-"title": "舒服、精准、售后",
-"text": "年轻时配眼镜往往只图价格便宜，现在年纪大一点才明白，戴得舒服、度数精准、以及完善的售后服务，其实才是最重要的。🏆 选对店真的很关键！👓"
+title:"儿童视力｜轻巧又耐用的儿童镜框",
+text:"小孩戴眼镜最怕不耐用，这里推荐的镜框很轻也很有弹性。戴了几个月，在学校跑跑跳跳都没坏，比我们之前买的好很多。"
 },
 
 {
-"title": "Comfort, Accuracy & After-Sales",
-"text": "When I was younger, I only cared about the price. 🥇 Now, I fully understand that comfort, precise accuracy, and reliable after-sales service are what matter most. 👍"
+title:"Kids' Glasses｜Lightweight and Durable Frames",
+text:"Durability is our biggest worry with kids' glasses. The frame they recommended is light and flexible, and after months of running around at school it's still in perfect shape. Much better than what we had before."
 },
 
 {
-"title": "终于找到适合自己的渐进镜",
-"text": "其实我不是第一次配渐进镜了，之前戴别的总觉得头晕，一直怀疑自己是不是不适合。来到这里，他们完全没有急着推销贵的镜片，而是重新详细了解我的生活作息、工作内容和日常阅读距离。🎯 戴了几天后，第一次觉得看远、看近都非常顺畅自然，原来渐进镜真的可以做到这么舒服！🥹"
+title:"儿童视力｜定期复查让家长更放心",
+text:"每半年带孩子回来复查一次，他们都有保存之前的记录，会对比度数的变化给我们看。这种长期跟进，让我们很放心把孩子的眼睛交给他们。"
 },
 
 {
-"title": "Finally Found Progressive Lenses That Suit Me",
-"text": "This wasn’t my first pair of progressive lenses. I used to struggle with them and thought I simply couldn’t adapt. Instead of recommending expensive lenses straight away, they took the time to understand my daily routine, work lifestyle, and reading distance. 🎯 After a few days, everything finally felt incredibly natural. I didn’t know progressive lenses could be this comfortable! 😌"
+title:"Kids' Eye Care｜Reliable Follow-Up Every Six Months",
+text:"We bring our child back every six months. They keep the previous records and show us how the prescription has changed over time. That kind of long-term follow-up makes us trust them with our child's eyes."
 },
 
 {
-"title": "不是卖眼镜，而是解决问题",
-"text": "以前一直以为自己看东西模糊只是度数加深，检查后才发现真正的原因根本不是我想的那样。🛠️ 最喜欢这里的一点是，验光师绝不急着下结论，而是一步一步耐心解释，让我明白眼睛的实际状况，也清楚知道该怎么改善。🙌"
+title:"儿童视力｜两个孩子一起检查也很顺利",
+text:"周末带两个孩子一起来检查，本来担心会很乱，结果店员安排得很好，一个验光一个挑镜框，整个过程很顺，小朋友也没有闹。"
 },
 
 {
-"title": "They Don’t Just Sell Glasses — They Solve Problems",
-"text": "I always thought my vision was just getting worse due to degree changes. After a thorough examination, I realised the root cause was entirely different. 🛠️ What I appreciate most is that they never rush to conclusions. Everything was explained step-by-step, helping me understand what was happening and how to improve it. 💡"
+title:"Kids' Eye Test｜A Smooth Visit With Both Children",
+text:"Brought both kids on a weekend and expected chaos. The staff organised it well, one doing the eye test while the other chose frames. Everything went smoothly and the kids stayed happy."
 },
 
 {
-"title": "跨境也值得",
-"text": "我是专门从新加坡过来的，原本还担心会花很多时间在等待。🇸🇬 结果整个流程被安排得井井合条，验光过程非常严谨细致，完全不会赶时间。眼镜是每天都要戴、一戴就是几年的东西，我觉得非常值得交托给真正专业的人。💯"
+title:"老花 / 渐进镜片｜三天就适应渐进镜",
+text:"第一次配渐进镜片，朋友都说很难适应，我本来很担心。验光师教我怎么移动眼睛看远看近，还说有问题随时回来。戴了三天就习惯了，现在完全离不开。"
 },
 
 {
-"title": "Worth Crossing the Border",
-"text": "I travelled all the way from Singapore and was worried it might consume too much time. 🦁 Surprisingly, the entire process was beautifully organised. The eye examination was thorough and never felt rushed. Since I'll be wearing these glasses every single day for years, it's absolutely worth trusting the professionals here. 💯"
+title:"Progressive Lenses｜Adapted in Just Three Days",
+text:"First time with progressive lenses, and friends warned me they're hard to get used to. The optometrist showed me how to move my eyes for near and far, and told me to come back any time if something felt off. I adapted in three days and can't do without them now."
 },
 
 {
-"title": "没有压力的购物体验",
-"text": "整个过程最让人享受的就是完全没有压力！🍃 staff 给的建议都很中肯，而且最后都会充分尊重我的决定。在现在这种动不动就强力推销的时代，能有这样纯粹、舒适的服务体验，真的越来越少见了。✨"
+title:"老花 / 渐进镜片｜爸爸终于愿意配老花眼镜",
+text:"爸爸看手机一直要拿得很远，又不肯承认自己老花。带他来这里检查，验光师很会沟通，爸爸很乐意就配了眼镜。现在看报纸看手机都轻松了，他自己也很满意。"
 },
 
 {
-"title": "A Relaxed Shopping Experience",
-"text": "The entire experience was completely stress-free! 🍃 The staff gave honest, practical recommendations while fully respecting my choice. It's incredibly rare these days to find a place that doesn't pressure you into buying. Highly recommended! ⭐"
+title:"Reading Glasses｜Dad Finally Agreed to Get Reading Glasses",
+text:"My dad kept holding his phone at arm's length but wouldn't admit he needed reading glasses. The optometrist talked with him so naturally that he happily agreed to get a pair. Now he reads the paper and his phone with ease, and he's very pleased."
 },
 
 {
-"title": "真正站在顾客角度",
-"text": "我一开始的预算其实没有很高，但他们完全没有因此敷衍应付，反而很认真地帮我在预算内搭配出最适合我的组合。❤️ 整个体验让我深深感受到，他们是真的在为顾客着想，而不是只想急着做成一单生意。👍"
+title:"老花 / 渐进镜片｜渐进镜的清晰范围更宽了",
+text:"以前的渐进镜片看旁边总是模糊，一定要转头才看得清楚。这次在这里重新配，清楚的范围宽了很多，走楼梯和开车都安心多了。"
 },
 
 {
-"title": "They Truly Put Customers First",
-"text": "My budget wasn't high, but they didn't treat my request casually. 🤝 Instead, they sincerely put effort into helping me find the best combination within my budget. It genuinely felt like they cared about solving my vision needs rather than just making a quick sale! 💖"
+title:"Progressive Lenses｜A Wider and Clearer Viewing Area",
+text:"My old progressive lenses were always blurry at the sides and I had to turn my head to see clearly. The new pair from here has a much wider clear zone. Walking down stairs and driving feel a lot safer now."
 },
 
 {
-"title": "家人的眼睛，放心交给他们",
-"text": "自己配得好，后来把爸爸妈妈也带过来了。👴 长辈配镜最怕戴了头晕或不舒服，但这里的团队非常有耐心，一点一点细心调整，也愿意花时间听长辈表达感受。看到家人现在眼镜戴得这么舒服，比什么都让我开心！🥰"
+title:"老花 / 渐进镜片｜清楚了解每种镜片的差别",
+text:"镜片种类很多，我自己完全看不懂。店员很耐心地解释每一种的差别和适合什么人，没有硬推最贵的，最后让我自己决定，感觉很被尊重。"
 },
 
 {
-"title": "I Trust Them With My Family",
-"text": "After my excellent experience, I brought my parents here too. 👵 Older folks are usually worried about the discomfort of new lenses, but the team patiently adjusted everything and listened carefully to their feedback. Seeing my parents happy and seeing clearly means everything to me! ❤️"
+title:"Progressive Lenses｜Patient Advice Without Pressure",
+text:"There are so many lens types and I had no idea what the differences were. The staff patiently explained each option and who it suits, never pushed the most expensive one, and left the decision to me. I felt respected."
 },
 
 {
-"title": "细节决定体验",
-"text": "以前总觉得验光不就是坐在那里看几个英文字母而已，来到这里才知道，原来背后有这么多会影响配戴舒适度的关键细节。💎 难怪以前在别家配的眼镜，戴久了总觉得哪里怪怪的。真的长知识了！💡"
+title:"老花 / 渐进镜片｜售后调整很负责任",
+text:"新眼镜戴了一个星期，觉得看近的时候有点不对。联系他们之后，马上叫我回去重新检查和调整，调好之后就完全没问题了。售后真的很负责任。"
 },
 
 {
-"title": "The Details Make the Difference",
-"text": "I used to think an eye test was just reading letters off a wall chart. 🔍 Coming here opened my eyes to how many intricate details actually affect long-term comfort. No wonder my old glasses always felt slightly off! The level of technical detail here is unmatched. ✨"
+title:"Progressive Lenses｜Responsible After-Sales Support",
+text:"After a week with my new glasses, reading felt slightly off. When I contacted them they asked me to come in straight away for a re-check and adjustment. Now they're perfect. Really responsible after-sales service."
 },
 
 {
-"title": "专业，但不会让人有距离感",
-"text": "整个团队给人的感觉极其专业，但同时又非常亲切接地气。🤗 有什么视力上的疑问都可以直接问，他们都会用通俗易懂的方式耐心解答，完全没有那种高高在上、“你应该要懂”的傲慢感，给人的感觉很温暖。❤️"
+title:"老花 / 渐进镜片｜办公室用眼更舒服了",
+text:"每天对着电脑八九个小时，下午眼睛就很累。验光师按我的工作习惯推荐了适合办公室用的镜片，现在下班时眼睛舒服很多，头也不痛了。"
 },
 
 {
-"title": "Professional Yet Approachable",
-"text": "The entire team is highly professional, yet incredibly warm and down-to-earth. 🌟 I could ask any silly question about my eyesight without feeling judged, and they explained everything perfectly without any patronising attitude. Made the whole journey so comfortable! 🙌"
+title:"Office Lenses｜More Comfortable After Long Hours at Work",
+text:"I spend eight or nine hours a day at the computer and my eyes were exhausted by the afternoon. The optometrist recommended lenses suited to office work, and now my eyes feel much better at the end of the day. No more headaches."
 },
 
 {
-"title": "售后让我留下来",
-"text": "最让我印象深刻的其实不是配眼镜当天，而是过了几天他们还会特地发消息，关心我戴得习不习惯、有没有哪里需要微调。🔥 如果需要调校，他们也随时非常热心帮忙。现在能把售后做得这么认真到位的店，真的太难得了！👏"
+title:"镜框款式｜终于找到适合自己脸型的镜框",
+text:"我对镜框完全没有概念，店员会根据我的脸型和平时的穿衣风格推荐几款，还很老实地说哪副不太适合我。最后选的那副，同事都说很好看。"
 },
 
 {
-"title": "Excellent After-Sales Service",
-"text": "What impressed me most wasn't just the day I collected my glasses, but the proactive follow-up days later to ensure I was adapting well. 💯 Knowing they are always ready to assist with adjustments provides immense reassurance. True after-sales service is hard to come by! 👍"
+title:"Frames｜Found a Style That Suits My Face",
+text:"I had no idea what frames would suit me. The staff suggested a few based on my face shape and the way I dress, and honestly told me which ones didn't work. My colleagues all say the pair I chose looks great."
 },
 
 {
-"title": "值得长期信任",
-"text": "眼镜毕竟是每天从早戴到晚的必需品，与其为了便宜一直换，不如一步到位配到最好的。🏡 这次最大的收获，不仅仅是得到了一副舒服的眼镜，更是帮自己和家人找到了一间以后可以一直回访、绝对信赖的眼镜店。🏆"
+title:"镜框款式｜小脸也能找到合适的镜框",
+text:"我的脸比较小，以前很难买到合适的镜框，戴着总是滑下来。这里试了几副就找到刚刚好的，店员还帮我调整到很稳，终于不用一直推眼镜了。"
 },
 
 {
-"title": "A Place I'll Keep Coming Back To",
-"text": "Since we wear our glasses every single day, it’s much wiser to get them done perfectly once than to constantly search for replacements. 🏡 My biggest takeaway wasn't just getting comfortable glasses, but finding a highly reliable optical shop I can trust for years to come! ⭐"
-},
-
-{"title": "终于适应款", "text": "之前在别家试过几次渐进镜都不习惯，总觉得头晕。这次在这里配终于大获成功！👍 看远看近转换非常顺畅舒服，极力推荐！👏"},
-{"title": "Finally Adapted", "text": "I tried progressive lenses multiple times before elsewhere but could never adapt. This time, it finally works perfectly! 🎯 My vision is smooth and comfortable for both far and near distance. 👍"},
-{"title": "不头晕款", "text": "以前戴渐进镜走路总觉得地面浮浮的、容易头晕。这副完全不会，走路视线非常自然稳定，真的太满意了！🌟"},
-{"title": "No Dizziness", "text": "I used to experience dizziness and distortion with progressive lenses, but this pair feels completely natural even when walking. 🚶‍♂️ Very satisfied with the precision work! 😍"},
-{"title": "专业调整款", "text": "这里的验光师极其专业，会不厌其烦地帮你反复微调，绝不是那种流水线随便配配的。🔬 专业度高，戴起来的舒适度真的差很多！💯"},
-{"title": "Professional Adjustment", "text": "The optometrist measured and adjusted everything with absolute precision, rather than just doing a quick routine check. 👨‍⚕️ You can feel a massive difference in daily comfort! 💎"},
-{"title": "看电脑舒服款", "text": "平时工作需要长时间对着电脑，这副渐进镜的视野范围很宽、很清楚，一整天下来眼睛也不会酸涩累眼，工作轻松很多！💻"},
-{"title": "Comfortable for Computer", "text": "I rely heavily on my laptop daily, and this progressive lens provides a very sharp and wide field of view. 👩‍💻 Significantly less eye strain now — working is so much easier! 🚀"},
-{"title": "老花救星款", "text": "自打有老花之后看东西一直很困扰，这副渐进镜真的帮到我，简直是救星！🌟 现在不用一直频繁换眼镜了，非常方便！"},
-{"title": "Presbyopia Savior", "text": "Presbyopia used to be such a hassle for me. This progressive lens has been an absolute life-changer. 🦸‍♂️ No more constantly switching or removing glasses! 🎯"},
-{"title": "服务耐心款", "text": "店员很有耐心教我初次配戴渐进镜的适应技巧，一步一步教，完全没有丝毫不耐烦，这点真的很加分！❤️ 👍"},
-{"title": "Patient Service", "text": "They spent quality time guiding me on how to naturally adapt to my progressive lenses with great patience. 🥰 Excellent customer service makes all the difference! 👍"},
-{"title": "多次失败后成功款", "text": "之前在外面的眼镜店配过两次都失败了，本来都快放弃了，这次在这里配终于成功，专业技术果然有差别！🎉 真的很谢谢！"},
-{"title": "Success After Failures", "text": "I failed twice at other optical shops with progressive lenses, but this place finally got it right. 🏆 The professional expertise here is undeniable! 😭"},
-{"title": "生活方便款", "text": "现在日常出门，只需要一副眼镜就可以看远看近，不管是开车还是看手机都无比顺心，再也不用把眼镜拿上拿下了！✨ 👍"},
-{"title": "Convenient Vision", "text": "Now, one single pair handles everything seamlessly from distant roads to phone screens. 🌟 Incredible convenience for my daily life — no more taking them on and off! 📱"},
-{"title": "视觉清晰款", "text": "整个镜片的视野非常明亮清晰，远近转换的盲区很小、过渡很顺，完全没有那种晃晃的晕眩感，特别舒服！👁️"},
-{"title": "Clear Vision", "text": "The clarity is amazing and the visual transition is incredibly smooth, without any of that swaying, dizzy sensation. 🌈 Exceptionally comfortable to wear all day! 😊"},
-{"title": "强烈推荐款", "text": "如果你因为害怕头晕而一直不敢尝试渐进镜，真心建议你来这里试试看，真的会让你体验到不一样的专业度！🔥 👍"},
-{"title": "Highly Recommended", "text": "If you've been hesitant about trying progressive lenses due to fear of adaptation issues, you must try this place. 🌟 It will completely change your perspective! 👍"},
-{"title": "新加坡特地过来", "text": "我们是从新加坡特地越堤过来的，听身边朋友介绍说这里做儿童视力管理非常专业。🇸🇬 果然验光真的很仔细，小朋友全程也很配合！👍"},
-{"title": "Came from Singapore", "text": "Travelled all the way from Singapore after high recommendations from friends. 🚆 Their children’s vision management is incredibly professional, detailed, and great with kids! 👧"},
-{"title": "Stellest 控制度数", "text": "孩子戴依视路 Stellest 镜片已经有一段时间了，这次复查度数控制得很不错，控制稳定，家长真的会比较安心！👀 ❤️"},
-{"title": "Stellest Progress Good", "text": "My child has been wearing Stellest lenses for a while now, and the latest check-up shows the myopia progression is brilliantly controlled. 📉 Major peace of mind for parents! 👁️"},
-{"title": "用心教护眼", "text": "验光师解释得很清楚，不只是单纯配眼镜，还会花时间教我们怎么帮孩子保护平时视力、纠正用眼习惯，真的很用心！❤️ 🌟"},
-{"title": "Careful Explanation", "text": "The optometrist didn't just sell us a pair of glasses; they actively educated us on children's vision hygiene and habits. 💡 Deeply impressed by their dedication. ✨"},
-{"title": "温柔检查", "text": "我家孩子平时非常排斥和害怕做视力检查，但这里整个过程超级温柔，像玩游戏一样，小朋友完全不会紧张！🥰 👍"},
-{"title": "Gentle Check", "text": "My kid is usually highly anxious during eye checks, but the team here was incredibly gentle and playful, making the whole experience fun and stress-free! 🌸 👍"},
-{"title": "专业儿童中心", "text": "一对比就能明显感觉到他们是专做儿童视力管理的专家，不是普通眼镜店，硬件设备和专业度都让人很放心把孩子交给他们。🏫"},
-{"title": "Trusted Kids Vision Care", "text": "You can immediately tell they specialize in pediatric vision care rather than just basic optics. 🎯 The equipment and expertise are top-tier. Highly trustworthy! ✨"},
-{"title": "路途虽远值得", "text": "虽然每次要从新加坡长途过来花点时间，但整体的配镜体验和服务真的值得，专业度完全拉满！👍 以后都来这里了。"},
-{"title": "Worth the Trip", "text": "Even with the travel distance from Singapore, the exceptional service and technical standards make it completely worth it. 🚗 A premium experience every single time. 👍"},
-{"title": "持续跟进", "text": "配了眼镜之后还有持续的专业跟进服务，按时提醒我们带孩子回来复查，真的是一家很负责任的儿童视力管理中心！👏"},
-{"title": "Follow-up Care", "text": "They offer fantastic continuity of care with proactive follow-ups and regular check-up reminders. 🔄 A highly responsible and structured vision centre. ⭐"},
-{"title": "度数减慢感恩", "text": "孩子之前近视度数一直在飙升，急死我们了。现在用了这里的方案终于慢下来了，真的很感恩能找到这里！🙏 ❤️"},
-{"title": "Degree Slowed Down", "text": "My child’s prescription was shooting up rapidly before, but it has officially slowed down since starting care here. ❤️ Beyond grateful to the team! 🙏"},
-{"title": "家长安心", "text": "作为家长，最重要就是一份安心。这里每一个检查步骤都会和我们解释得清清楚楚，非常有信心继续在这里做视力管理！🛡️"},
-{"title": "Peace of Mind", "text": "As parents, peace of mind is paramount. 🔒 Every clinical step was explained to us perfectly, giving us total confidence to continue our child’s vision care journey here. ✨"},
-{"title": "新加坡可参考", "text": "如果在新加坡一直找不到合适的、细致的儿童视力管理，这里真的很值得考虑，专业度与绝佳的耐心绝对没话说！👍 🌟"},
-{"title": "Worth Considering", "text": "If you're struggling to find attentive and dedicated kids' vision care in Singapore, this place is well worth the travel. 🌟 Outstanding service and patience! 💯"},
-{"title": "老字号，专业", "text": "20多年老店果然名不虚传！老字号不仅验光超级严谨专业，服务态度也极尽温柔，让人一千个放心！🏆 💯"},
-{"title": "Old Shop, Professional", "text": "A reputable 20+ year establishment that truly stands out. ⏳ Exceptional optometric expertise delivered with gentle, premium hospitality. Maximum peace of mind! ✨"},
-{"title": "镜框超多", "text": "店里的潮流镜框新款真的超级多，选择丰富到让我直接犯了选择困难症🤣 最后在店员建议下买到一副超喜欢的，戴着特好看！"},
-{"title": "Many Frames", "text": "An endless wall of original and trendy frame designs! Completely spoilt for choice 🤣 Left with an absolute dream pair that I am completely obsessed with! 👓"},
-{"title": "小孩验光", "text": "小孩验光过程非常细心有爱，Stellest 镜片原理也讲解得清清楚楚、通俗易懂，用心到让做家长的感到无比踏实安心。👧 ❤️"},
-{"title": "Kids Eye Check", "text": "The children's eye test was executed with masterclass patience. 🧒 The Stellest lens technology was briefed explicitly, ensuring both parent and child felt completely secure. ⭐"},
-{"title": "正品牌", "text": "全线都是正规大品牌的镜片和镜框，官方正品保障，品质摸得着看得见，戴着看世界超级清晰！🛡️ 💎"},
-{"title": "Genuine Brands", "text": "100% genuine and original luxury brands for both frames and lenses. 💎 The physical build quality is superb and optical clarity is crystal clear. 👍"},
-{"title": "服务温柔", "text": "店员小姐姐们讲话细声细语、超级温柔，业务解释也非常清晰，整个配镜的过程非常舒服放松。🌸 🥰"},
-{"title": "Sweet Service", "text": "The retail associates are incredibly gentle, articulate, and friendly. 🥰 Zero pressure environment with immense warmth. Absolutely love the customer experience! 💖"},
-{"title": "专业推荐", "text": "顾问的推荐非常中肯专业，绝对不会盲目 hard sell 贵的，而是切切实实帮我找到最适合的镜框，真的太贴心了！👏"},
-{"title": "Pro Recommendations", "text": "Superb styling advice without a single ounce of hard selling. 🤝 They genuinely pair frames based on your skeletal structure and personal style. Highly thoughtful! ✨"},
-{"title": "环境舒服", "text": "店里环境干净宽敞，布置得非常舒适温馨，来配眼镜连带着心情都会变好，整体体验极佳！🌿 ☀️"},
-{"title": "Comfy Environment", "text": "A beautifully illuminated, spacious, and spotlessly clean boutique. ✨ The pleasant atmosphere instantly uplifts your mood throughout the visit. 🌿"},
-{"title": "Stellest很棒", "text": "孩子戴依视路 Stellest 镜片适应得很快很习惯，度数也稳定下来没有飙升，真的很感谢专业团队的照顾！🙏 👍"},
-{"title": "Stellest Works!", "text": "My child adapted instantly to the Stellest lenses and the recent progression report came back perfectly stable. 🚀 Immense gratitude to the team for their unparalleled care! 🙌"},
-{"title": "回头客", "text": "我自己从读书时期的学生党，一路在这家店配到如今上班，他们始终如一地保持着专业与诚实，用心又可靠！🔥"},
-{"title": "Loyal Customer", "text": "I’ve literally evolved from a student to a working professional while retaining this shop as my solo choice. 💎 Consistent excellence, integrity, and reliability for years! 🏆"},
-{"title": "性价比高", "text": "镜框品质绝佳、服务一流、价格也十分厚道合理，性价比超高，真心觉得值得推荐给身边的亲朋好友！💰 💯"},
-{"title": "Value for Money", "text": "High-end product craftsmanship, five-star service hospitality, and exceptionally fair, transparent pricing. ⭐ A definite 10/10 recommendation! 💎"},
-{"title": "专业验光 细心Pro Eye Check", "text": "验光师特别的细心认真，每一步检测都会做出清晰解释，让我真切感觉到我的视力被好好照顾着。🔬 👍"},
-{"title": "Pro Eye Check", "text": "The optometrist demonstrated stellar attention to detail. 👨‍⚕️ Every scientific testing layer was clarified flawlessly — felt genuinely well-curated and premium. 🌟"},
-{"title": "视力改善 Vision Improved", "text": "这里的验光真的极其准确，配出来的度数刚刚好，看东西瞬间变高清晰度，视觉体验焕然一新，谢谢你们！👁️ 🎉"},
-{"title": "Clear Vision", "text": "The refraction test was pinpoint accurate. 🌈 The new prescription feels amazingly balanced, and my surroundings became instantly high-definition. Thank you so much! 🤩"},
-{"title": "用心照顾 Caring & Careful", "text": "从进门开始详细验光到最后挑选镜框，全程每一个环节都特别用心和温柔，觉得自己被认真对待了，超级感动！❤️ ✨"},
-{"title": "Caring & Careful", "text": "From clinical refraction to tactical styling, they poured absolute heart and unconditional patience into the session. 💖 A rare, genuinely human-centric retail service! 🥇"},
-{
-"title": "终于找到适合自己的渐进镜",
-"text": "其实我不是第一次配渐进镜了，之前戴别家的总是不习惯，一直怀疑自己是不是不适合。来到这里，他们完全没有急着推销我换贵镜片，而是重新很仔细地了解我的生活习惯、日常工作和看书看手机的距离。🎯 戴了几天后，第一次觉得看远看近都很顺畅自然，原来渐进镜真的可以戴得这么舒服！😌"
+title:"Frames｜Finally Found Frames for My Small Face",
+text:"I have a small face and frames always used to slide down my nose. Here I found a good fit after just a few tries, and they adjusted it so it stays put. Finally no more pushing my glasses up all day."
 },
 
 {
-"title": "Finally Found Progressive Lenses That Suit Me",
-"text": "This wasn’t my first pair of progressive lenses. I used to struggle with them and thought I simply couldn't adapt. Instead of pushing expensive lenses straight away, they took the time to understand my daily routine, work style, and reading distance. 🎯 After a few days, everything finally felt natural. I didn’t know progressive lenses could be this comfortable! 😌"
+title:"镜框款式｜不同预算都有不错的选择",
+text:"镜框从平价到比较高档的都有，不同预算都能选到质量不错的。店员不会因为你选便宜的就态度不一样，这点我很欣赏。"
 },
 
 {
-"title": "不是卖眼镜，而是解决问题",
-"text": "以前看东西模糊，一直以为只是自己度数加深，检查后才发现真正的原因根本不是我想的那样。🛠️ 最喜欢他们家一点，就是验光师不会急着下结论，而是一步一步耐心解释给听，让人很清楚知道眼睛的实际状况，也知道该怎么去改善。💡"
+title:"Frames｜Good Choices for Different Budgets",
+text:"They have frames from affordable to premium, with good quality options at every budget. The staff treat you the same whichever price range you choose, which I really appreciate."
 },
 
 {
-"title": "They Don’t Just Sell Glasses — They Solve Problems",
-"text": "I always thought my vision was just getting worse due to degree changes. But after a thorough examination, I realised the root cause was entirely different. 🛠️ What I appreciate most is that they never rush to conclusions. Everything was explained step-by-step, helping me understand what was happening and how to improve it. 💡"
+title:"镜框款式｜轻巧镜框，戴一整天也舒服",
+text:"以前的眼镜太重，戴久了鼻子都有压痕。这次店员推荐了一副很轻的镜框，戴一整天几乎感觉不到，鼻子也不痛了。"
 },
 
 {
-"title": "没有压力的购物体验",
-"text": "整个过程最让人享受的就是完全没有压力！🍃 工作人员会给很中肯的建议，但最后都会充分尊重我的决定，不会硬硬推销。在现在这种动不动就狂推 upgrade 的时代，能有这样纯粹、舒适的服务，真的越来越少见了。👍"
+title:"Frames｜Lightweight and Comfortable All Day",
+text:"My old glasses were so heavy they left marks on my nose. This time the staff recommended a very light frame, and I barely notice it even after a full day. No more sore nose."
 },
 
 {
-"title": "A Relaxed Shopping Experience",
-"text": "The entire experience was completely stress-free! 🍃 The staff gave honest, practical recommendations while fully respecting my final choice. It's very rare these days to find a shop that doesn't pressure you into buying or upgrading. Highly recommended! ⭐"
+title:"镜框款式｜终于配到有度数的太阳眼镜",
+text:"一直想要一副有度数的太阳眼镜开车用，在这里配了之后，白天开长途舒服很多，不用再眯着眼睛，款式也很好看。"
 },
 
 {
-"title": "真正站在顾客角度",
-"text": "我一开始给的预算其实没有很高，但他们完全没有因为这样就随便敷衍介绍，反而很认真地帮我搭配出最适合我的组合。❤️ 整个体验让我深深感受到，他们是真的站在我们顾客的角度在想办法，而不是只想急着做成一单生意。👍"
+title:"Prescription Sunglasses｜Great for Daytime Driving",
+text:"I had wanted prescription sunglasses for driving for a long time. Since getting a pair here, long drives in the daytime are much more comfortable, no more squinting, and they look good too."
 },
 
 {
-"title": "They Truly Put Customers First",
-"text": "My budget wasn't high, but they didn't treat my request casually at all. 🤝 Instead, they sincerely put effort into helping me find the best combination within my budget. It genuinely felt like they cared about solving my vision needs rather than just making a quick sale! 💖"
+title:"镜框款式｜新眼镜让整个人更有精神",
+text:"换了新眼镜之后，好几个朋友都说我看起来精神很多，还问我在哪里配的。真的谢谢店员当时花时间陪我慢慢挑。"
 },
 
 {
-"title": "家人的眼睛，放心交给他们",
-"text": "自己配得好，后来把爸爸妈妈也带过来这里配眼镜了。👴 长辈配镜最怕戴了头晕或不舒服，但这里的团队非常有耐心，一点一点细心调整，也愿意花时间听长辈表达感受。看到长辈现在眼镜戴得舒舒服服，比什么都重要！🥰"
+title:"Frames｜My New Glasses Got So Many Compliments",
+text:"After switching to my new glasses, several friends said I look fresher and asked where I got them. Thank you to the staff for taking the time to help me choose without rushing."
 },
 
 {
-"title": "I Trust Them With My Family",
-"text": "After my excellent experience, I brought my parents here too. 👵 Older folks are usually worried about the discomfort of new lenses, but the team patiently adjusted everything and listened carefully to their feedback. Seeing my parents happy and seeing clearly means everything to me! ❤️"
+title:"服务态度｜自在又舒服的购物体验",
+text:"一进门就有人亲切招呼，但不会一直跟在旁边推销，让我自己慢慢看。有问题问的时候又回答得很详细，这样的服务让人很舒服。"
 },
 
 {
-"title": "细节决定体验",
-"text": "以前总觉得验光不就是坐在那里看几个英文字母而已，来到这里才知道，原来背后有那么多会影响配戴舒适度的关键细节。🔍 难怪以前在别家配的眼镜，戴久了总觉得哪里怪怪的，这次真的找对地方了！💡"
+title:"Service｜A Warm Welcome Without Any Pressure",
+text:"Warmly greeted at the door, but nobody followed me around trying to sell. I could browse at my own pace, and when I had questions they answered in detail. A really comfortable experience."
 },
 
 {
-"title": "The Details Make the Difference",
-"text": "I used to think an eye test was just reading letters off a wall chart. 🔍 Coming here opened my eyes to how many intricate details actually affect long-term comfort. No wonder my old glasses always felt slightly off! The level of attention here is top-notch. ✨"
+title:"服务态度｜每个问题都耐心解答",
+text:"店员很细心，我问了很多很基本的问题，她都没有不耐烦，一个一个解释清楚。离开的时候感觉自己学到了很多关于眼睛的知识。"
 },
 
 {
-"title": "专业，但不会让人有距离感",
-"text": "整个团队给人的感觉非常专业，但同时又很亲切、很好聊。🤗 有什么视力上的疑问都可以直接问，他们都会用大白话耐心回答，完全没有那种“你怎么连这个都不懂”的傲慢感，感觉非常舒服。❤️"
+title:"Service｜Patient Answers to All My Questions",
+text:"The staff were very attentive. I asked a lot of basic questions and she patiently explained each one. I left feeling I had learned a lot about my own eyes."
 },
 
 {
-"title": "Professional Yet Approachable",
-"text": "The entire team is highly professional, yet incredibly warm and down-to-earth. 🌟 I could ask any question about my eyesight without feeling embarrassed, and they explained everything perfectly without being patronising. Made the whole journey so comfortable! 🙌"
+title:"服务态度｜一家人来沟通也很方便",
+text:"家里老人只会讲华语，孩子比较习惯讲英文，这里的店员几种语言都可以沟通，一家人一起来都很方便，不会有误会。"
 },
 
 {
-"title": "售后让我留下来",
-"text": "最让我印象深刻的其实不是拿眼镜当天，而是过了几天他们还会主动发 WhatsApp 过来，关心我戴得习不习惯、有没有哪里需要微调。🔥 之后需要调校眼镜框，他们也随时非常热心帮忙。现在能把售后服务做得这么认真到位的店，真的太难得了！👏"
+title:"Service｜Easy Communication for the Whole Family",
+text:"My parents only speak Mandarin and my kids prefer English. The staff here can switch between languages easily, so our whole family can come together without any misunderstandings."
 },
 
 {
-"title": "Excellent After-Sales Service",
-"text": "What impressed me most wasn't just the day I collected my glasses, but the proactive follow-up days later to ensure I was adapting well. 💯 Knowing they are always ready to assist with adjustments provides immense reassurance. True after-sales service is hard to come by! 👍"
+title:"服务态度｜环境整洁，整个过程很有条理",
+text:"店里很干净整齐，验光室也很舒服。从检查、挑镜框到付款，每一步都很有条理，让人感觉很专业，也很放心。"
 },
 
 {
-"title": "值得长期信任",
-"text": "眼镜毕竟是每天从早戴到晚的必需品，与其为了便宜一直换，不如一步到位配到最好的。🏡 这次最大的收获，不仅仅是得到了一副舒服的眼镜，更是帮自己和家人找到了一间以后可以一直回访、绝对信赖的眼镜店。🏆"
+title:"Service｜Clean Shop and Well-Organised Experience",
+text:"The shop is clean and tidy, and the testing room is comfortable. From the check-up to choosing frames and paying, every step was well organised. It feels professional and reassuring."
 },
 
 {
-"title": "A Place I'll Keep Coming Back To",
-"text": "Since we wear our glasses every single day, it’s much wiser to get them done perfectly once than to constantly search for replacements. 🏡 My biggest takeaway wasn't just getting comfortable glasses, but finding a highly reliable optical shop I can trust for years to come! ⭐"
+title:"服务态度｜第三次回来，服务依然很好",
+text:"已经是第三次来这里配眼镜了，每次服务都一样好，不会因为是熟客就随便。我也介绍了几个家人和同事过来，他们都很满意。"
+},
+
+{
+title:"Service｜Consistently Good Service Every Visit",
+text:"This is my third time getting glasses here and the service has been consistently good every time, even as a regular. I've recommended family members and colleagues, and they've all been happy."
+},
+
+{
+title:"服务态度｜真诚实在，不会乱推销",
+text:"老板本身就是验光师，讲话很实在，会直接告诉你需不需要换，不会为了生意乱推销。现在很少遇到这么诚实的店了。"
+},
+
+{
+title:"Service｜Honest Advice From an Experienced Owner",
+text:"The owner is an optometrist and speaks very straightforwardly, telling you honestly whether you need a change or not and never oversells. It's rare to find a shop this honest."
+},
+
+{
+title:"服务态度｜第一次戴隐形眼镜也学会了",
+text:"第一次戴隐形眼镜，自己完全不敢放进眼睛。店员很耐心地一步一步教我怎么戴、怎么拿下来、怎么清洗，教到我自己会了才让我回家。"
+},
+
+{
+title:"Contact Lenses｜Patient Guidance for a First-Time Wearer",
+text:"My first time with contact lenses and I was too scared to put them in. The staff patiently taught me step by step how to insert, remove and clean them, and only sent me home once I could do it myself."
+},
+
+{
+title:"取货 / 售后｜眼镜提早做好，还有贴心通知",
+text:"眼镜比我预期的时间更早做好，一做好就 WhatsApp 通知我来拿，不用自己一直打电话去问，对上班族来说真的很方便。"
+},
+
+{
+title:"Collection｜Early Completion and Convenient WhatsApp Updates",
+text:"My glasses were ready sooner than expected, and they sent me a WhatsApp message as soon as they were done. No need to keep calling to check. Very convenient for working people."
+},
+
+{
+title:"取货 / 售后｜取眼镜时还会仔细调整",
+text:"拿眼镜的时候，店员不是交给我就算了，而是让我戴上，仔细帮我调整鼻托和镜脚，确认不会松也不会夹，才让我离开。"
+},
+
+{
+title:"Collection｜Careful Adjustments Before Heading Home",
+text:"When I collected my glasses, they didn't just hand them over. They had me put them on and carefully adjusted the nose pads and arms until they were neither loose nor tight before I left."
+},
+
+{
+title:"取货 / 售后｜眼镜歪了也能及时帮忙处理",
+text:"不小心把眼镜坐歪了，以为要重新买一副。拿回来之后他们很快就帮我修好调正，真的很感动，这样用心的店值得支持。"
+},
+
+{
+title:"After-Sales｜Quick Help When My Glasses Got Bent",
+text:"I accidentally sat on my glasses and thought I'd need a new pair. They repaired and straightened them quickly. I was really touched. A shop that cares like this deserves support."
+},
+
+{
+title:"取货 / 售后｜小问题也愿意马上帮忙",
+text:"眼镜的螺丝松了，路过顺便进来问问。店员马上帮我处理，几分钟就好了，还顺便帮我清洁镜片，完全没有嫌麻烦。"
+},
+
+{
+title:"After-Sales｜Quick Help With a Loose Screw",
+text:"A screw on my glasses came loose, so I dropped in while passing by. The staff fixed it in a few minutes and even cleaned my lenses, without any fuss at all."
+},
+
+{
+title:"取货 / 售后｜WhatsApp询问，回复又快又清楚",
+text:"配眼镜之后有些小问题，在 WhatsApp 问都回复得很快，解释得也很清楚。不用特地跑一趟，对忙碌的人来说真的帮了很大的忙。"
+},
+
+{
+title:"After-Sales｜Quick and Helpful WhatsApp Support",
+text:"I had a few small questions after getting my glasses, and they replied quickly and clearly on WhatsApp. Saved me a trip, which is a big help when you're busy."
+},
+
+{
+title:"取货 / 售后｜地点方便，全家配眼镜都放心",
+text:"店就在 Johor Jaya，很好找，附近停车也方便。带家里老人来不用走太远，以后全家配眼镜都会来这里。"
+},
+
+{
+title:"Location｜Convenient Location in Johor Jaya",
+text:"The shop is in Johor Jaya, easy to find, with convenient parking nearby. It's close enough to bring my elderly parents, and our whole family will get our glasses here from now on."
+},
+
+{
+title:"取货 / 售后｜从头到尾都让人安心",
+text:"从验光、挑镜框到拿眼镜，每一步都让人觉得很安心。不是那种只想卖东西的店，而是真的会为顾客着想。以后配眼镜就认定这家了。"
+},
+
+{
+title:"Overall Experience｜My Go-To Optical Shop",
+text:"From the eye test to choosing frames to collecting my glasses, every step felt reassuring. This isn't a shop that just wants to sell, they genuinely look out for their customers. This is my go-to optical shop now."
 }
-  
+
+];const reviews = [
+
+{
+title:"验光 / 眼睛检查｜晚上开车终于清楚了",
+text:"之前一直觉得自己度数没变，懒得重新检查。这次来 NCA 验光，验光师一项一项做得很仔细，还跟我解释为什么晚上开车会觉得灯光散开。新眼镜戴了一个星期，晚上开车真的清楚很多，后悔没早点来。"
+},
+
+{
+title:"Eye Test｜Night Driving Is So Much Clearer",
+text:"I always assumed my prescription hadn't changed, so I kept putting off a new test. The optometrist here went through every step carefully and explained why lights looked smeared when I drove at night. A week in with the new glasses and night driving is so much clearer. Wish I had come sooner."
+},
+
+{
+title:"验光 / 眼睛检查｜终于找到头晕的原因",
+text:"之前在别家配的眼镜戴了两个月一直头晕，还以为是自己适应不了。来这里重新检查才发现散光角度有偏差。重新做了一副，戴上去马上感觉不一样，头晕也没有了，真的很感谢。"
+},
+
+{
+title:"Eye Test｜They Found the Cause of My Dizziness",
+text:"My glasses from another shop gave me dizzy spells for two months and I thought it was just me not adjusting. A re-test here found the astigmatism axis was off. With the new pair I felt the difference immediately and the dizziness is gone. Really grateful."
+},
+
+{
+title:"验光 / 眼睛检查｜验光过程真的很有耐心",
+text:"我是那种验光时一直说「好像差不多」的人，自己都觉得不好意思。验光师完全没有不耐烦，一次次帮我对比，直到我真的确定哪个比较清楚。这种耐心真的很难得。"
+},
+
+{
+title:"Eye Test｜So Patient During the Eye Examination",
+text:"I'm the kind of person who keeps saying \"they look about the same\" during an eye test, and I felt a bit embarrassed. The optometrist was never impatient and kept comparing until I was really sure which was clearer. That kind of patience is rare."
+},
+
+{
+title:"验光 / 眼睛检查｜不只是卖眼镜，也关心眼睛健康",
+text:"本来只是想换个镜框顺便验光，结果验光师发现我眼睛很干，还教我平时用电脑时怎么让眼睛休息。感觉他们是真的关心眼睛健康，不只是卖眼镜。"
+},
+
+{
+title:"Eye Test｜They Genuinely Care About Eye Health",
+text:"I only came to change my frame and do a quick test, but the optometrist noticed my eyes were quite dry and showed me how to rest them during computer work. It felt like they genuinely care about eye health, not just selling glasses."
+},
+
+{
+title:"验光 / 眼睛检查｜没有预约也能轻松安排",
+text:"下班顺路走进来，没有预约，以为要等很久，结果很快就安排我验光了。整个过程没有一直推销，有什么选择都讲清楚让我自己决定，感觉很舒服。"
+},
+
+{
+title:"Eye Test｜A Smooth Walk-In Experience",
+text:"Walked in after work with no appointment and expected a long wait, but they got me in quickly. No constant upselling, they just explained the options and let me decide. A very comfortable experience."
+},
+
+{
+title:"验光 / 眼睛检查｜根据需要推荐，不乱推销",
+text:"这次度数只加深了一点，我本来以为一定要换整副贵的。验光师很老实地跟我说，按我的用眼习惯普通镜片就够了。这样诚实的店现在真的不多，以后会一直回来。"
+},
+
+{
+title:"Eye Test｜Honest Advice Without Upselling",
+text:"My power only went up slightly and I assumed I'd have to buy an expensive new pair. The optometrist honestly told me standard lenses were enough for how I use my eyes. Shops this honest are hard to find. I'll keep coming back."
+},
+
+{
+title:"验光 / 眼睛检查｜第一次这么了解自己的眼睛",
+text:"检查做得比我想象中全面，不只是看度数，还检查了眼睛其他的状况。最后把结果一项一项解释给我听，我第一次这么清楚自己眼睛的情况。"
+},
+
+{
+title:"Eye Test｜A Thorough Check-Up and Clear Explanation",
+text:"The check-up was more thorough than I expected, not just the prescription but other aspects of my eyes too. They went through the results one by one, and for the first time I really understand the condition of my eyes."
+},
+
+{
+title:"验光 / 眼睛检查｜对长辈特别有耐心",
+text:"带七十多岁的妈妈来配眼镜，她听力不太好，反应也比较慢。店员一直很温柔地放慢说话，耐心等她回答，一点都没有催。看到妈妈戴上新眼镜开心的样子，我们全家都很感激。"
+},
+
+{
+title:"Eye Test｜So Gentle and Patient With My Elderly Mum",
+text:"Brought my mum, who is in her seventies, for new glasses. Her hearing isn't great and she's slow to respond, but the staff spoke gently and slowly and waited patiently without rushing her. Seeing how happy she was with her new glasses meant a lot to our whole family."
+},
+
+{
+title:"儿童视力｜孩子第一次验光也不害怕了",
+text:"孩子第一次验光很紧张，一直拉着我的手。验光师很会跟小朋友聊天，用玩游戏的方式做检查，她后来还说下次还要来。做家长的看到真的很安心。"
+},
+
+{
+title:"Kids' Eye Test｜A Fun First Eye Examination",
+text:"My kid was really nervous at her first eye test and wouldn't let go of my hand. The optometrist chatted with her and turned the test into a little game. Afterwards she said she wants to come again. As a parent, that put me at ease."
+},
+
+{
+title:"儿童视力｜耐心解释孩子的视力情况",
+text:"学校视力检查说孩子可能近视，我们当时很慌。来这里检查后，验光师详细解释了孩子的情况和平时要注意什么，没有吓我们，也没有乱推销，心里踏实多了。"
+},
+
+{
+title:"Kids' Eye Test｜Clear and Reassuring Advice for Parents",
+text:"The school screening said our son might be short-sighted and we were worried. The optometrist explained his condition clearly and what we should watch out for at home, without scaring us or pushing anything. We left feeling much calmer."
+},
+
+{
+title:"儿童视力｜终于选到孩子喜欢的眼镜",
+text:"孩子挑镜框挑了快半小时，一下要蓝色一下要黑色。店员一直陪着他试，还帮他看哪副戴起来最舒服。最后选到他自己很喜欢的，现在每天都愿意乖乖戴。"
+},
+
+{
+title:"Kids' Glasses｜Found a Frame My Child Loves",
+text:"My kid spent almost half an hour choosing a frame, changing his mind between blue and black. The staff stayed with him the whole time and helped check which felt most comfortable. He loves the pair he picked and actually wants to wear them every day."
+},
+
+{
+title:"儿童视力｜轻巧又耐用的儿童镜框",
+text:"小孩戴眼镜最怕不耐用，这里推荐的镜框很轻也很有弹性。戴了几个月，在学校跑跑跳跳都没坏，比我们之前买的好很多。"
+},
+
+{
+title:"Kids' Glasses｜Lightweight and Durable Frames",
+text:"Durability is our biggest worry with kids' glasses. The frame they recommended is light and flexible, and after months of running around at school it's still in perfect shape. Much better than what we had before."
+},
+
+{
+title:"儿童视力｜定期复查让家长更放心",
+text:"每半年带孩子回来复查一次，他们都有保存之前的记录，会对比度数的变化给我们看。这种长期跟进，让我们很放心把孩子的眼睛交给他们。"
+},
+
+{
+title:"Kids' Eye Care｜Reliable Follow-Up Every Six Months",
+text:"We bring our child back every six months. They keep the previous records and show us how the prescription has changed over time. That kind of long-term follow-up makes us trust them with our child's eyes."
+},
+
+{
+title:"儿童视力｜两个孩子一起检查也很顺利",
+text:"周末带两个孩子一起来检查，本来担心会很乱，结果店员安排得很好，一个验光一个挑镜框，整个过程很顺，小朋友也没有闹。"
+},
+
+{
+title:"Kids' Eye Test｜A Smooth Visit With Both Children",
+text:"Brought both kids on a weekend and expected chaos. The staff organised it well, one doing the eye test while the other chose frames. Everything went smoothly and the kids stayed happy."
+},
+
+{
+title:"老花 / 渐进镜片｜三天就适应渐进镜",
+text:"第一次配渐进镜片，朋友都说很难适应，我本来很担心。验光师教我怎么移动眼睛看远看近，还说有问题随时回来。戴了三天就习惯了，现在完全离不开。"
+},
+
+{
+title:"Progressive Lenses｜Adapted in Just Three Days",
+text:"First time with progressive lenses, and friends warned me they're hard to get used to. The optometrist showed me how to move my eyes for near and far, and told me to come back any time if something felt off. I adapted in three days and can't do without them now."
+},
+
+{
+title:"老花 / 渐进镜片｜爸爸终于愿意配老花眼镜",
+text:"爸爸看手机一直要拿得很远，又不肯承认自己老花。带他来这里检查，验光师很会沟通，爸爸很乐意就配了眼镜。现在看报纸看手机都轻松了，他自己也很满意。"
+},
+
+{
+title:"Reading Glasses｜Dad Finally Agreed to Get Reading Glasses",
+text:"My dad kept holding his phone at arm's length but wouldn't admit he needed reading glasses. The optometrist talked with him so naturally that he happily agreed to get a pair. Now he reads the paper and his phone with ease, and he's very pleased."
+},
+
+{
+title:"老花 / 渐进镜片｜渐进镜的清晰范围更宽了",
+text:"以前的渐进镜片看旁边总是模糊，一定要转头才看得清楚。这次在这里重新配，清楚的范围宽了很多，走楼梯和开车都安心多了。"
+},
+
+{
+title:"Progressive Lenses｜A Wider and Clearer Viewing Area",
+text:"My old progressive lenses were always blurry at the sides and I had to turn my head to see clearly. The new pair from here has a much wider clear zone. Walking down stairs and driving feel a lot safer now."
+},
+
+{
+title:"老花 / 渐进镜片｜清楚了解每种镜片的差别",
+text:"镜片种类很多，我自己完全看不懂。店员很耐心地解释每一种的差别和适合什么人，没有硬推最贵的，最后让我自己决定，感觉很被尊重。"
+},
+
+{
+title:"Progressive Lenses｜Patient Advice Without Pressure",
+text:"There are so many lens types and I had no idea what the differences were. The staff patiently explained each option and who it suits, never pushed the most expensive one, and left the decision to me. I felt respected."
+},
+
+{
+title:"老花 / 渐进镜片｜售后调整很负责任",
+text:"新眼镜戴了一个星期，觉得看近的时候有点不对。联系他们之后，马上叫我回去重新检查和调整，调好之后就完全没问题了。售后真的很负责任。"
+},
+
+{
+title:"Progressive Lenses｜Responsible After-Sales Support",
+text:"After a week with my new glasses, reading felt slightly off. When I contacted them they asked me to come in straight away for a re-check and adjustment. Now they're perfect. Really responsible after-sales service."
+},
+
+{
+title:"老花 / 渐进镜片｜办公室用眼更舒服了",
+text:"每天对着电脑八九个小时，下午眼睛就很累。验光师按我的工作习惯推荐了适合办公室用的镜片，现在下班时眼睛舒服很多，头也不痛了。"
+},
+
+{
+title:"Office Lenses｜More Comfortable After Long Hours at Work",
+text:"I spend eight or nine hours a day at the computer and my eyes were exhausted by the afternoon. The optometrist recommended lenses suited to office work, and now my eyes feel much better at the end of the day. No more headaches."
+},
+
+{
+title:"镜框款式｜终于找到适合自己脸型的镜框",
+text:"我对镜框完全没有概念，店员会根据我的脸型和平时的穿衣风格推荐几款，还很老实地说哪副不太适合我。最后选的那副，同事都说很好看。"
+},
+
+{
+title:"Frames｜Found a Style That Suits My Face",
+text:"I had no idea what frames would suit me. The staff suggested a few based on my face shape and the way I dress, and honestly told me which ones didn't work. My colleagues all say the pair I chose looks great."
+},
+
+{
+title:"镜框款式｜小脸也能找到合适的镜框",
+text:"我的脸比较小，以前很难买到合适的镜框，戴着总是滑下来。这里试了几副就找到刚刚好的，店员还帮我调整到很稳，终于不用一直推眼镜了。"
+},
+
+{
+title:"Frames｜Finally Found Frames for My Small Face",
+text:"I have a small face and frames always used to slide down my nose. Here I found a good fit after just a few tries, and they adjusted it so it stays put. Finally no more pushing my glasses up all day."
+},
+
+{
+title:"镜框款式｜不同预算都有不错的选择",
+text:"镜框从平价到比较高档的都有，不同预算都能选到质量不错的。店员不会因为你选便宜的就态度不一样，这点我很欣赏。"
+},
+
+{
+title:"Frames｜Good Choices for Different Budgets",
+text:"They have frames from affordable to premium, with good quality options at every budget. The staff treat you the same whichever price range you choose, which I really appreciate."
+},
+
+{
+title:"镜框款式｜轻巧镜框，戴一整天也舒服",
+text:"以前的眼镜太重，戴久了鼻子都有压痕。这次店员推荐了一副很轻的镜框，戴一整天几乎感觉不到，鼻子也不痛了。"
+},
+
+{
+title:"Frames｜Lightweight and Comfortable All Day",
+text:"My old glasses were so heavy they left marks on my nose. This time the staff recommended a very light frame, and I barely notice it even after a full day. No more sore nose."
+},
+
+{
+title:"镜框款式｜终于配到有度数的太阳眼镜",
+text:"一直想要一副有度数的太阳眼镜开车用，在这里配了之后，白天开长途舒服很多，不用再眯着眼睛，款式也很好看。"
+},
+
+{
+title:"Prescription Sunglasses｜Great for Daytime Driving",
+text:"I had wanted prescription sunglasses for driving for a long time. Since getting a pair here, long drives in the daytime are much more comfortable, no more squinting, and they look good too."
+},
+
+{
+title:"镜框款式｜新眼镜让整个人更有精神",
+text:"换了新眼镜之后，好几个朋友都说我看起来精神很多，还问我在哪里配的。真的谢谢店员当时花时间陪我慢慢挑。"
+},
+
+{
+title:"Frames｜My New Glasses Got So Many Compliments",
+text:"After switching to my new glasses, several friends said I look fresher and asked where I got them. Thank you to the staff for taking the time to help me choose without rushing."
+},
+
+{
+title:"服务态度｜自在又舒服的购物体验",
+text:"一进门就有人亲切招呼，但不会一直跟在旁边推销，让我自己慢慢看。有问题问的时候又回答得很详细，这样的服务让人很舒服。"
+},
+
+{
+title:"Service｜A Warm Welcome Without Any Pressure",
+text:"Warmly greeted at the door, but nobody followed me around trying to sell. I could browse at my own pace, and when I had questions they answered in detail. A really comfortable experience."
+},
+
+{
+title:"服务态度｜每个问题都耐心解答",
+text:"店员很细心，我问了很多很基本的问题，她都没有不耐烦，一个一个解释清楚。离开的时候感觉自己学到了很多关于眼睛的知识。"
+},
+
+{
+title:"Service｜Patient Answers to All My Questions",
+text:"The staff were very attentive. I asked a lot of basic questions and she patiently explained each one. I left feeling I had learned a lot about my own eyes."
+},
+
+{
+title:"服务态度｜一家人来沟通也很方便",
+text:"家里老人只会讲华语，孩子比较习惯讲英文，这里的店员几种语言都可以沟通，一家人一起来都很方便，不会有误会。"
+},
+
+{
+title:"Service｜Easy Communication for the Whole Family",
+text:"My parents only speak Mandarin and my kids prefer English. The staff here can switch between languages easily, so our whole family can come together without any misunderstandings."
+},
+
+{
+title:"服务态度｜环境整洁，整个过程很有条理",
+text:"店里很干净整齐，验光室也很舒服。从检查、挑镜框到付款，每一步都很有条理，让人感觉很专业，也很放心。"
+},
+
+{
+title:"Service｜Clean Shop and Well-Organised Experience",
+text:"The shop is clean and tidy, and the testing room is comfortable. From the check-up to choosing frames and paying, every step was well organised. It feels professional and reassuring."
+},
+
+{
+title:"服务态度｜第三次回来，服务依然很好",
+text:"已经是第三次来这里配眼镜了，每次服务都一样好，不会因为是熟客就随便。我也介绍了几个家人和同事过来，他们都很满意。"
+},
+
+{
+title:"Service｜Consistently Good Service Every Visit",
+text:"This is my third time getting glasses here and the service has been consistently good every time, even as a regular. I've recommended family members and colleagues, and they've all been happy."
+},
+
+{
+title:"服务态度｜真诚实在，不会乱推销",
+text:"老板本身就是验光师，讲话很实在，会直接告诉你需不需要换，不会为了生意乱推销。现在很少遇到这么诚实的店了。"
+},
+
+{
+title:"Service｜Honest Advice From an Experienced Owner",
+text:"The owner is an optometrist and speaks very straightforwardly, telling you honestly whether you need a change or not and never oversells. It's rare to find a shop this honest."
+},
+
+{
+title:"服务态度｜第一次戴隐形眼镜也学会了",
+text:"第一次戴隐形眼镜，自己完全不敢放进眼睛。店员很耐心地一步一步教我怎么戴、怎么拿下来、怎么清洗，教到我自己会了才让我回家。"
+},
+
+{
+title:"Contact Lenses｜Patient Guidance for a First-Time Wearer",
+text:"My first time with contact lenses and I was too scared to put them in. The staff patiently taught me step by step how to insert, remove and clean them, and only sent me home once I could do it myself."
+},
+
+{
+title:"取货 / 售后｜眼镜提早做好，还有贴心通知",
+text:"眼镜比我预期的时间更早做好，一做好就 WhatsApp 通知我来拿，不用自己一直打电话去问，对上班族来说真的很方便。"
+},
+
+{
+title:"Collection｜Early Completion and Convenient WhatsApp Updates",
+text:"My glasses were ready sooner than expected, and they sent me a WhatsApp message as soon as they were done. No need to keep calling to check. Very convenient for working people."
+},
+
+{
+title:"取货 / 售后｜取眼镜时还会仔细调整",
+text:"拿眼镜的时候，店员不是交给我就算了，而是让我戴上，仔细帮我调整鼻托和镜脚，确认不会松也不会夹，才让我离开。"
+},
+
+{
+title:"Collection｜Careful Adjustments Before Heading Home",
+text:"When I collected my glasses, they didn't just hand them over. They had me put them on and carefully adjusted the nose pads and arms until they were neither loose nor tight before I left."
+},
+
+{
+title:"取货 / 售后｜眼镜歪了也能及时帮忙处理",
+text:"不小心把眼镜坐歪了，以为要重新买一副。拿回来之后他们很快就帮我修好调正，真的很感动，这样用心的店值得支持。"
+},
+
+{
+title:"After-Sales｜Quick Help When My Glasses Got Bent",
+text:"I accidentally sat on my glasses and thought I'd need a new pair. They repaired and straightened them quickly. I was really touched. A shop that cares like this deserves support."
+},
+
+{
+title:"取货 / 售后｜小问题也愿意马上帮忙",
+text:"眼镜的螺丝松了，路过顺便进来问问。店员马上帮我处理，几分钟就好了，还顺便帮我清洁镜片，完全没有嫌麻烦。"
+},
+
+{
+title:"After-Sales｜Quick Help With a Loose Screw",
+text:"A screw on my glasses came loose, so I dropped in while passing by. The staff fixed it in a few minutes and even cleaned my lenses, without any fuss at all."
+},
+
+{
+title:"取货 / 售后｜WhatsApp询问，回复又快又清楚",
+text:"配眼镜之后有些小问题，在 WhatsApp 问都回复得很快，解释得也很清楚。不用特地跑一趟，对忙碌的人来说真的帮了很大的忙。"
+},
+
+{
+title:"After-Sales｜Quick and Helpful WhatsApp Support",
+text:"I had a few small questions after getting my glasses, and they replied quickly and clearly on WhatsApp. Saved me a trip, which is a big help when you're busy."
+},
+
+{
+title:"取货 / 售后｜地点方便，全家配眼镜都放心",
+text:"店就在 Johor Jaya，很好找，附近停车也方便。带家里老人来不用走太远，以后全家配眼镜都会来这里。"
+},
+
+{
+title:"Location｜Convenient Location in Johor Jaya",
+text:"The shop is in Johor Jaya, easy to find, with convenient parking nearby. It's close enough to bring my elderly parents, and our whole family will get our glasses here from now on."
+},
+
+{
+title:"取货 / 售后｜从头到尾都让人安心",
+text:"从验光、挑镜框到拿眼镜，每一步都让人觉得很安心。不是那种只想卖东西的店，而是真的会为顾客着想。以后配眼镜就认定这家了。"
+},
+
+{
+title:"Overall Experience｜My Go-To Optical Shop",
+text:"From the eye test to choosing frames to collecting my glasses, every step felt reassuring. This isn't a shop that just wants to sell, they genuinely look out for their customers. This is my go-to optical shop now."
+}
+
 ];
 
 function getRandomReviews(arr,count){
